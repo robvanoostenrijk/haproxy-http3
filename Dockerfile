@@ -3,7 +3,7 @@ FROM alpine:latest AS builder
 
 ARG SSL_LIBRARY=aws-lc
 
-ARG AWS_LC_TAG=v5.16.0 \
+ARG AWS_LC_TAG=v5.18.0 \
 	LIBRESSL_TAG=v4.4.1 \
 	OPENSSL_TAG=openssl-4.1.1 \
 	WOLFSSL_TAG=v5.9.4 \
