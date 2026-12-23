@@ -3,11 +3,11 @@ FROM alpine:latest AS builder
 
 ARG SSL_LIBRARY=aws-lc
 
-ARG AWS_LC_TAG=v5.18.0 \
+ARG AWS_LC_TAG=v5.19.0 \
 	LIBRESSL_TAG=v4.4.1 \
 	OPENSSL_TAG=openssl-4.1.1 \
-	WOLFSSL_TAG=v5.9.4 \
-	HAPROXY_VERSION=3.5.0
+	WOLFSSL_TAG=v5.9.6 \
+	HAPROXY_VERSION=3.5.1
 
 RUN <<EOF
 set -ex
